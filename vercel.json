@@ -1,0 +1,26 @@
+{
+  "buildCommand": "",
+  "devCommand": "python -m http.server 3000",
+  "installCommand": "",
+  "framework": "html",
+  "public": true,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "env": [],
+  "build": {
+    "env": {
+      "VERCEL_ANALYTICS_ID": ""
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    }
+  ]
+}
